@@ -20,4 +20,6 @@ RUN chown appuser:appgroup app.jar
 
 USER appuser
 
+EXPOSE 8080
+
 ENTRYPOINT ["java", "-jar", "/app/app.jar"]
