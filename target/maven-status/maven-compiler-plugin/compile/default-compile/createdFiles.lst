@@ -1,0 +1,4 @@
+com\airecruiter\mailcron\MailCronApplication.class
+com\airecruiter\mailcron\service\MailCronService.class
+com\airecruiter\mailcron\repository\PendingEmailRepository.class
+com\airecruiter\mailcron\entity\PendingEmail.class
